@@ -82,7 +82,7 @@ $ /usr/lib/chromium/content_shell --ozone-platform=gbm --no-sandbox
 Run content_shell
 ```
 $ /usr/lib/chromium/content_shell --ozone-platform=gbm --no-sandbox https://github.com/joone/wiki/blob/master/performance_test_web_graphics.md
-
+```
 ## Tips
 Show frame rate counter and GPU memory usage
 ```
@@ -107,6 +107,5 @@ $ bitbake -f -c compile chromium
 * https://layers.openembedded.org/layerindex/branch/master/recipes/
 * http://www.yoctoproject.org/docs/latest/yocto-project-qs/yocto-project-qs.html
 * https://github.com/ds-hwang/wiki/wiki/build-chromium-on-yocto
-* https://github.com/rakuco/meta-crosswalk
 * https://wiki.yoctoproject.org/wiki/Tracing_and_Profiling
 
