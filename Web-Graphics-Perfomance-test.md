@@ -29,9 +29,9 @@
 ## Tips
 If you add the runtime parameter below, Chromium overlays an FPS meter at the top right of the browser window which updates in real-time.
 ```
---show-fps-counter --enable-logging=stderr --v=2
+--show-fps-counter 
 ```
-However, it is difficult to calculate the average of fps. In this case, add the below parameters, you will see the change of fps in your terminal. Copy more than 50 values and calculate the average.
+However, it is difficult to calculate the average of FPS. In this case, add the below parameters, you will see the change of FPS in your terminal. Copy more than 50 values and calculate the average.
 ```
  --enable-logging=stderr --v=2
 ```
