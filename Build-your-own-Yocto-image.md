@@ -98,10 +98,11 @@ Show log information
 ```
 $ cd ~yocto/poky/build/tmp/work/core2-64-poky-linux/chromium/67.../chromium-67.../out/Release
 ```
-### To recompile your source code if you change a line in it.
+### To recompile your source code if you update the extracted code from a tarball under poky/build/tmp/...
 ```
 $ bitbake -f -c compile chromium
 ```
+note: this change will be removed when you change your build configration.
 
 ## References
 * https://layers.openembedded.org/layerindex/branch/master/recipes/
