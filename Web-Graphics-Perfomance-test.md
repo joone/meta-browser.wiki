@@ -26,6 +26,10 @@
 * https://www.youtube.com/watch?v=7Vk3qJ4LwAw (vp9 4k 60fps)
 * https://www.youtube.com/watch?v=1La4QzGeaaQ&t=218s (vp9 8K 60fps)
 
+```
+$ out/Release/content_shell --ozone-platform=gbm --enable-accelerated-video  --show-fps-counter  --no-sandbox
+```
+
 ## Tips
 If you add the runtime parameter below, Chromium overlays an FPS meter at the top right of the browser window which updates in real-time.
 ```
