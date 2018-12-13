@@ -15,10 +15,10 @@ $ git clone https://github.com/imyller/meta-nodejs.git
 $ git clone git://git.yoctoproject.org/meta-intel.git
 $ git clone git://git.openembedded.org/meta-openembedded
 ```
-### Checkout ozone_gbm_67 branch.
+### Checkout ozone_gbm_69 branch.
 ```
 $ cd meta-browser
-$ git checkout ozone_gbm_67
+$ git checkout ozone_gbm_69
 $ cd ../yocto/poky
 $ source oe-init-build-env
 $ cd build
