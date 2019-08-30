@@ -98,7 +98,7 @@ Show log information
 ```
 $ cd ~yocto/poky/build/tmp/work/core2-64-poky-linux/chromium/67.../chromium-67.../out/Release
 ```
-### To recompile your source code if you update the extracted code from a tarball under poky/build/tmp/...
+### Recompile your source code when you update the code from a tarball under poky/build/tmp/...
 ```
 $ bitbake -f -c compile chromium
 ```
